@@ -48,7 +48,13 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .avatar:hover{animation-duration:.7s}
 @media (prefers-reduced-motion:reduce){.brand img,.avatar,.avatar::before,.avatar::after{animation:none}}
 @keyframes bgshift{0%,100%{background-position:100% 0%,0% 20%,0% 0%}50%{background-position:0% 30%,100% 60%,0% 100%}}
-body{background-size:160% 160%,160% 160%,100% 220%;animation:bgshift 18s ease-in-out infinite}
+body{background:linear-gradient(120deg,#FFE3EA 0%,#FFF6F1 25%,#FFC9D6 50%,#FFF1E4 75%,#FFE9EC 100%);background-size:300% 300%;background-attachment:fixed;animation:bgflow 14s ease-in-out infinite}
+@keyframes bgflow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.bgfx::before,.bgfx::after{content:"";position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(60px);opacity:.55}
+.bgfx::before{background:radial-gradient(circle,#FFB3C6,transparent 65%);top:-18vmax;left:-12vmax;animation:drift1 16s ease-in-out infinite alternate}
+.bgfx::after{background:radial-gradient(circle,#FFD9A8,transparent 65%);bottom:-20vmax;right:-14vmax;animation:drift2 20s ease-in-out infinite alternate}
+@keyframes drift1{from{transform:translate(0,0) scale(1)}to{transform:translate(38vw,26vh) scale(1.25)}}
+@keyframes drift2{from{transform:translate(0,0) scale(1.15)}to{transform:translate(-34vw,-24vh) scale(.9)}}
 .bgfx{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .bgfx span{position:absolute;bottom:-60px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.95),rgba(255,182,201,.55) 60%,rgba(255,143,171,.25));box-shadow:0 0 24px rgba(255,143,171,.35);animation:rise linear infinite;opacity:0}
 .bgfx span.paw{background:none;box-shadow:none;border-radius:0}
