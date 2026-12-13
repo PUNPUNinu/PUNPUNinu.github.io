@@ -48,7 +48,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .avatar:hover{animation-duration:.7s}
 @media (prefers-reduced-motion:reduce){.brand img,.avatar,.avatar::before,.avatar::after{animation:none}}
 @keyframes bgshift{0%,100%{background-position:100% 0%,0% 20%,0% 0%}50%{background-position:0% 30%,100% 60%,0% 100%}}
-body{background:linear-gradient(120deg,#FFE3EA 0%,#FFF6F1 25%,#FFC9D6 50%,#FFF1E4 75%,#FFE9EC 100%);background-size:300% 300%;background-attachment:fixed;animation:bgflow 14s ease-in-out infinite}
+body{background:#FFE9EC}
+.bgfx{background:linear-gradient(120deg,#FFE3EA 0%,#FFF6F1 25%,#FFB3C6 50%,#FFF1E4 75%,#FFE9EC 100%);background-size:300% 300%;animation:bgflow 12s ease-in-out infinite}
 @keyframes bgflow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 .bgfx::before,.bgfx::after{content:"";position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(60px);opacity:.55}
 .bgfx::before{background:radial-gradient(circle,#FFB3C6,transparent 65%);top:-18vmax;left:-12vmax;animation:drift1 16s ease-in-out infinite alternate}
@@ -60,7 +61,7 @@ body{background:linear-gradient(120deg,#FFE3EA 0%,#FFF6F1 25%,#FFC9D6 50%,#FFF1E
 .bgfx span.paw{background:none;box-shadow:none;border-radius:0}
 @keyframes rise{0%{transform:translateY(0) translateX(0) rotate(0deg);opacity:0}8%{opacity:1}50%{transform:translateY(-55vh) translateX(28px) rotate(40deg)}92%{opacity:.7}100%{transform:translateY(-112vh) translateX(-18px) rotate(90deg);opacity:0}}
 nav,header,main,footer{position:relative;z-index:1}
-@media (prefers-reduced-motion:reduce){body{animation:none}.bgfx{display:none}}
+
 .navlinks{display:flex;gap:26px}
 .navlinks a{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
 .navlinks a:hover{color:var(--blue)}
