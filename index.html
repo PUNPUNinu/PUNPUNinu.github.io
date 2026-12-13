@@ -36,6 +36,16 @@ nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--f-display);font-weight:800;font-size:15px;letter-spacing:-.02em;color:var(--ink)}
 .brand img{width:28px;height:28px;border-radius:50%}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2deg)}}
+@keyframes bob-sm{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-3px) rotate(4deg)}}
+@keyframes pawfloat{0%{opacity:0;transform:translateY(6px) rotate(-10deg) scale(.8)}25%{opacity:.9}100%{opacity:0;transform:translateY(-34px) rotate(14deg) scale(1.05)}}
+.brand img{animation:bob-sm 2.6s ease-in-out infinite}
+.avatar{position:relative;animation:bob 3.4s ease-in-out infinite}
+.avatar::before,.avatar::after{content:"🐾";position:absolute;font-size:20px;pointer-events:none;animation:pawfloat 3.4s ease-in-out infinite}
+.avatar::before{right:-4px;top:6px}
+.avatar::after{left:-8px;top:26px;font-size:15px;animation-delay:1.7s}
+.avatar:hover{animation-duration:.7s}
+@media (prefers-reduced-motion:reduce){.brand img,.avatar,.avatar::before,.avatar::after{animation:none}}
 .navlinks{display:flex;gap:26px}
 .navlinks a{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
 .navlinks a:hover{color:var(--blue)}
