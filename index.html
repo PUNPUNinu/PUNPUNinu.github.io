@@ -371,6 +371,8 @@ footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:upp
 .monitor-sound{position:absolute;right:26px;bottom:24px;z-index:2;font-family:var(--f-body);font-size:12px;font-weight:700;color:#1D1A1E;background:rgba(255,255,255,.94);border:0;border-radius:99px;padding:9px 16px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .monitor-sound:hover{background:#fff}
 @media(max-width:640px){.monitor-sound{right:16px;bottom:16px}}
+
+.monitor-play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#1D1A1E;font-size:30px;display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 14px 36px rgba(0,0,0,.35);z-index:2}
 </style>
 
 <nav>
@@ -442,8 +444,8 @@ footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:upp
     
     <div class="monitor-wrap">
       <div class="monitor">
-        <video src="https://video.twimg.com/amplify_video/2121585100689461248/vid/avc1/1280x720/vnoVM3DcIlXpjA62.mp4" poster="https://pbs.twimg.com/amplify_video_thumb/2121585100689461248/img/Cac00p6V4WzFxCSS.jpg?format=jpg&name=medium" autoplay muted loop playsinline preload="metadata"></video>
-        <span class="monitor-live">● NOW PLAYING</span><button class="monitor-sound" type="button" onclick="var v=this.parentNode.querySelector('video');v.muted=!v.muted;this.textContent=v.muted?'🔊 音を出す':'🔇 音を消す';v.play()">🔊 音を出す</button>
+        <video src="https://video.twimg.com/amplify_video/2121585100689461248/vid/avc1/640x360/7SEjzHknf75TBPrv.mp4" poster="https://pbs.twimg.com/amplify_video_thumb/2121585100689461248/img/Cac00p6V4WzFxCSS.jpg?format=jpg&name=medium" autoplay muted loop playsinline preload="auto" id="monitorVideo"></video>
+        <span class="monitor-live">● NOW PLAYING</span><button class="monitor-play" type="button" aria-label="再生">▶</button><button class="monitor-sound" type="button" onclick="var v=this.parentNode.querySelector('video');v.muted=!v.muted;this.textContent=v.muted?'🔊 音を出す':'🔇 音を消す';v.play()">🔊 音を出す</button>
       </div>
       <div class="monitor-stand"></div>
       <p class="monitor-cap">黒煙ぷんぷんシリーズ総集編 ― 代表作をモニターで常時再生中</p>
@@ -754,4 +756,15 @@ const AWARDS = [{"year": "2026", "title": "CapCut AI Video Contest 受賞", "wor
 })();
 </script>
 
+
+<script>
+(function(){var v=document.getElementById('monitorVideo');if(!v)return;var btn=document.querySelector('.monitor-play');
+function sync(){if(btn)btn.style.display=v.paused?'flex':'none';}
+function tryPlay(){var p=v.play();if(p)p.catch(function(){});sync();}
+v.addEventListener('play',sync);v.addEventListener('pause',sync);
+if(btn)btn.addEventListener('click',function(){tryPlay();});
+v.addEventListener('click',function(){if(v.paused)tryPlay();});
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)tryPlay();});},{threshold:.25}).observe(v);}
+tryPlay();})();
+</script>
 </body></html>
