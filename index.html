@@ -383,6 +383,12 @@ footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:upp
 .thumb .bubble{position:absolute;left:8px;right:8px;top:8px;bottom:auto;z-index:5;display:block;background:#fff;color:#1D1A1E;border:2px solid #E85D84;border-radius:14px;padding:7px 11px;font:800 12.5px/1.4 var(--f-display);box-shadow:0 6px 18px rgba(0,0,0,.28)}
 .thumb .chip{top:auto;bottom:8px;z-index:5}
 @media(max-width:640px){.thumb .bubble{top:6px;left:6px;right:6px;font-size:11px;padding:5px 8px}}
+
+/* bubble above video frame */
+.bubble-out{position:relative;display:block;background:#fff;color:#1D1A1E;border:2px solid #E85D84;border-radius:14px;padding:7px 11px;margin:0 2px 10px;font:800 12.5px/1.4 var(--f-display);box-shadow:0 4px 14px rgba(0,0,0,.10)}
+.bubble-out::after{content:'';position:absolute;left:24px;bottom:-8px;border:7px solid transparent;border-top-color:#E85D84}
+.thumb .chip{top:8px;bottom:auto}
+@media(max-width:640px){.bubble-out{font-size:11px;padding:5px 8px}}
 </style>
 
 <nav>
@@ -830,10 +836,10 @@ const ORDER = ["黒煙シリーズ","Pollo.AI","Domo.AI","Sousaku.AI","Mangami.A
     const list = sel === 'PICK' ? WORKS.filter((w,i) => i < 8 || w.pick) : sel === 'ALL' ? WORKS : WORKS.filter(w => (w.cats||[]).includes(sel));
     g.innerHTML = list.map(w => `
     <a class="work" href="${w.url}" target="_blank" rel="noopener">
-      <div class="thumb">
+      <span class="bubble-out">${esc(w.title)}</span><div class="thumb">
         <div class="chip"><span>${(w.cats&&w.cats[0])||w.type}</span>${w.award?`<span class="aw">AWARD</span>`:''}</div>
         <img src="${w.img}" alt="${esc(w.title)}" loading="lazy"${w.pos?` style="object-position:${w.pos}"`:''}>
-        <span class="bubble">${esc(w.title)}</span><span class="play" aria-hidden="true"></span>
+        <span class="play" aria-hidden="true"></span>
       </div>
       <div class="info"><div><h3>${esc(w.title)}</h3>${w.note?`<p>${esc(w.note)}</p>`:''}<div class="meta">${w.date||''}${w.cats&&w.cats.length?' ／ '+w.cats.join('・'):''}</div></div><span class="go">X で見る ↗</span></div>
     </a>`).join('');
