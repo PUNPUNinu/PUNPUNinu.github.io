@@ -358,6 +358,15 @@ h2{font-size:clamp(44px,7vw,84px);line-height:.98;letter-spacing:-.045em}
 #awards h3{font-family:var(--f-display);letter-spacing:-.01em}
 footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
 @media(max-width:640px){section{padding-block:88px 0}h2{font-size:clamp(36px,11vw,54px)}.profile{padding:24px 20px}}
+
+/* monitor feature */
+.monitor-wrap{max-width:880px;margin:0 auto 56px;text-align:center}
+.monitor{position:relative;background:#111;border-radius:18px;padding:14px;box-shadow:0 30px 70px rgba(29,26,30,.22),inset 0 0 0 1px #2a2a2a}
+.monitor video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#000}
+.monitor-live{position:absolute;left:26px;top:24px;font-family:var(--f-mono);font-size:10px;letter-spacing:.24em;color:#fff;background:rgba(0,0,0,.45);padding:6px 10px;border-radius:99px}
+.monitor-stand{width:180px;height:14px;margin:0 auto;background:linear-gradient(180deg,#2a2a2a,#111);border-radius:0 0 14px 14px}
+.monitor-cap{margin-top:18px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--text)}
+@media(max-width:640px){.monitor{padding:8px;border-radius:14px}.monitor-wrap{margin-bottom:40px}}
 </style>
 
 <nav>
@@ -425,6 +434,15 @@ footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:upp
   <section id="works">
     <div class="head">
       <div><h2>Works</h2><div class="sub">AI Movies Archive ／ 2026.10 – 2026.12・タグで絞り込み。タップでXの投稿へ</div></div>
+    </div>
+    
+    <div class="monitor-wrap">
+      <div class="monitor">
+        <video src="https://video.twimg.com/amplify_video/2121585100689461248/vid/avc1/1280x720/vnoVM3DcIlXpjA62.mp4" poster="https://pbs.twimg.com/amplify_video_thumb/2121585100689461248/img/Cac00p6V4WzFxCSS.jpg?format=jpg&name=medium" autoplay muted loop playsinline preload="metadata"></video>
+        <span class="monitor-live">● NOW PLAYING</span>
+      </div>
+      <div class="monitor-stand"></div>
+      <p class="monitor-cap">黒煙ぷんぷんシリーズ総集編 ― 代表作をモニターで常時再生中</p>
     </div>
     <div class="filters" id="filters"></div>
     <div class="grid" id="grid"></div>
