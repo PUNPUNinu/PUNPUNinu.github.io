@@ -301,6 +301,24 @@ h2{font-weight:750;letter-spacing:-.04em}
 .bgfx{opacity:.55}
 footer{letter-spacing:.06em}
 @media(max-width:640px){section{padding-block:72px 0}}
+
+/* === Stylish pass 2026-12-16 === */
+html{scroll-behavior:smooth}
+h2{background:linear-gradient(100deg,#2E2430 55%,#D94F78);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.label{display:inline-flex;align-items:center;gap:12px}
+.label::after{content:'';width:44px;height:1px;background:linear-gradient(90deg,#D94F78,transparent)}
+.profile{background:rgba(255,255,255,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.9);border-radius:28px;box-shadow:0 24px 60px rgba(217,79,120,.12)}
+.avatar img{border:3px solid #fff;box-shadow:0 12px 32px rgba(217,79,120,.25)}
+.cta a,.cta button{border-radius:99px;transition:transform .3s,box-shadow .3s}
+.cta a:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(217,79,120,.22)}
+.filters button{backdrop-filter:blur(8px)}
+.filters button.on{background:linear-gradient(100deg,#E85D84,#D94F78);border-color:transparent;color:#fff;box-shadow:0 8px 20px rgba(217,79,120,.28)}
+.thumb img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.work:hover .thumb img{transform:scale(1.06)}
+.chip span{background:rgba(46,36,48,.72);backdrop-filter:blur(6px);letter-spacing:.12em}
+#awards>div{border-top:1px solid var(--line);padding-block:18px}
+footer{border-top:1px solid var(--line);padding-block:36px}
+::selection{background:#FFC9D6}
 </style>
 
 <nav>
