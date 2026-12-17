@@ -557,6 +557,8 @@ const WORKS = [
 {"title": "おじいちゃんが若返って大冒険！？", "note": "若返ったおじいちゃんと犬姫の大冒険", "type": "AI MOVIE", "cats": ["Pollo.AI"], "date": "2026.12.11", "img": "https://pbs.twimg.com/amplify_video_thumb/2131184813528993792/img/S96HVy2aCXXlG0MK.jpg?format=jpg&name=medium", "url": "https://x.com/punpuninuhime/status/2131185056144372137"},
 {"title": "ババアの本気を見せてやる！", "note": "パワフルおばあちゃんの本気ドライブ", "type": "AI MOVIE", "cats": ["Pollo.AI"], "date": "2026.12.10", "img": "https://pbs.twimg.com/amplify_video_thumb/2131003457893261312/img/QQhuB5g_UhZVQak1.jpg?format=jpg&name=medium", "url": "https://x.com/punpuninuhime/status/2131003707424927964"},
 {"title": "音楽に合わせてぷんぷんもダンス", "note": "音楽に合わせて踊るぷんぷん犬姫", "type": "AI MOVIE", "cats": ["Domo.AI"], "date": "2026.12.12", "img": "https://pbs.twimg.com/amplify_video_thumb/2131426118049869824/img/QiefIUXDuslB75S1.jpg?format=jpg&name=medium", "url": "https://x.com/punpuninuhime/status/2131426304792928521"},
+{"title": "美術館の絵が、ぜんぶ動き出したら🎨", "note": "ART BREAK ― 絵画たちの秘密 ― Renoise CPP", "type": "AI MOVIE", "cats": ["Renoise"], "date": "2026.12.17", "img": "https://pbs.twimg.com/amplify_video_thumb/2133444973265846272/img/ItRetvicWizT0Kj4.jpg?format=jpg&name=medium", "url": "https://x.com/punpuninuhime/status/2133445322106077303", "pick": true},
+{"title": "物理法則なんてこの犬姫のキッチンでは通用しません♡🍳", "note": "Renoise CPP 初投稿", "type": "AI MOVIE", "cats": ["Renoise"], "date": "2026.12.17", "img": "https://pbs.twimg.com/amplify_video_thumb/2133439003131281408/img/h6OrKcsKD16LwS3-.jpg?format=jpg&name=medium", "url": "https://x.com/punpuninuhime/status/2133439177404596537"},
 {"title": "街ごとマジックにしてみてみました🎩", "note": "", "type": "AI MOVIE", "cats": ["Higgsfield"], "date": "2026.12.16", "img": "https://pbs.twimg.com/amplify_video_thumb/2132985760743817216/img/0uJGR5nGyUVu20G0.jpg?format=jpg&name=medium", "url": "https://x.com/punpuninuhime/status/2132986580285726999"},
 {"title": "どんなに年数が経過してもあの時の思い出の場所って忘れないですよねっ♡タブン...", "note": "", "type": "AI MOVIE", "cats": ["Higgsfield"], "date": "2026.12.16", "img": "https://pbs.twimg.com/amplify_video_thumb/2132870331799080961/img/6X-RakOS9_yq9fxy.jpg?format=jpg&name=medium", "url": "https://x.com/punpuninuhime/status/2132870480923373832"},
 {"title": "1皿の地球~", "note": "", "type": "AI MOVIE", "cats": ["Higgsfield"], "date": "2026.12.15", "img": "https://pbs.twimg.com/amplify_video_thumb/2132851568907325440/img/wwZguC1w2gVbiG_a.jpg?format=jpg&name=medium", "url": "https://x.com/punpuninuhime/status/2132851716534198677"},
@@ -852,7 +854,7 @@ const AWARDS = [{"year": "2026", "title": "CapCut AI Video Contest 受賞", "wor
 (function(){
   const counts = {};
   WORKS.forEach(w => (w.cats||[]).forEach(c => counts[c] = (counts[c]||0)+1));
-const ORDER = ["黒煙シリーズ","Pollo.AI","Domo.AI","Sousaku.AI","Mangami.AI","CapCut","TapNow","Migoo","TopView","Newtake","Higgsfield","SJinn","Mage","Flova.ai","OpenArt","GlobalGPT","MyClaw","HitPaw","Blender","OiiOii","Vidu","Seedance","その他","主催イラストイベント","AZ8"];
+const ORDER = ["黒煙シリーズ","Pollo.AI","Domo.AI","Sousaku.AI","Mangami.AI","CapCut","TapNow","Migoo","TopView","Renoise","Newtake","Higgsfield","SJinn","Mage","Flova.ai","OpenArt","GlobalGPT","MyClaw","HitPaw","Blender","OiiOii","Vidu","Seedance","その他","主催イラストイベント","AZ8"];
   const cats = ORDER.filter(c => counts[c]);
   const fb = document.getElementById('filters');
   const g = document.getElementById('grid');
