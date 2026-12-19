@@ -477,6 +477,18 @@ footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:upp
 .offer-stats b{color:var(--ink);font-family:var(--f-display)}
 .offer-stats em{font-style:normal;color:#E85D84;margin:0 8px}
 @media(max-width:640px){.offer{margin-top:40px}.offer-lead{font-size:14px;line-height:1.95}.offer-grid{grid-template-columns:1fr;gap:10px}.offer-card{padding:20px 20px 18px}.offer-card h4{font-size:17px;margin-top:10px}.offer-cta{width:100%;justify-content:center}.offer-stats{width:100%;text-align:center}}
+
+/* rakuten room banner 2026-12-19 */
+.room-banner{margin-top:28px;background:#141114;border:1px solid #282128;border-radius:20px;padding:clamp(26px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;position:relative;overflow:hidden}
+.room-banner::after{content:"";position:absolute;right:-90px;top:-120px;width:280px;aspect-ratio:1;border-radius:50%;background:#FF8FAB;opacity:.16;pointer-events:none}
+.room-banner .n{color:#FF8FAB;font:700 11px var(--f-mono);letter-spacing:.28em}
+.room-banner h3{color:#fff;font-family:var(--f-display);font-size:clamp(21px,3vw,29px);letter-spacing:-.02em;line-height:1.4;margin:10px 0 8px}
+.room-banner p{color:rgba(255,255,255,.64);font-size:13.5px;line-height:1.85;margin:0}
+.room-banner .room-btn{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#141114;font:700 14px var(--f-display);text-decoration:none;padding:15px 28px;border-radius:99px;transition:background .25s,color .25s,transform .25s;white-space:nowrap}
+.room-banner .room-btn span{color:#E85D84;transition:transform .25s,color .25s}
+.room-banner .room-btn:hover{background:#C94A72;color:#fff;transform:translateY(-2px)}
+.room-banner .room-btn:hover span{color:#fff;transform:translateX(3px)}
+@media(max-width:640px){.room-banner{padding:24px 20px}.room-banner .room-btn{width:100%;justify-content:center}}
 </style>
 
 <nav>
@@ -616,6 +628,15 @@ footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:upp
         <a class="lk" href="https://room.rakuten.co.jp/punpuninuhime/items" target="_blank" rel="noopener"><span class="ic" style="background:#BF0000"><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="17.5" text-anchor="middle" font-size="16" font-weight="800" fill="#fff" font-family="Arial,sans-serif">R</text></svg></span><div><b>楽天ROOM</b><small>@punpuninuhime</small></div><span class="tag g">愛用品・おすすめコスメ</span></a>
       </div>
     </div>
+  </div>
+
+  <div class="room-banner">
+    <div>
+      <div class="n">RAKUTEN ROOM</div>
+      <h3>犬姫のおすすめコスメ<br>楽天ROOMで紹介中</h3>
+      <p>気になるコスメをROOMにまとめています。</p>
+    </div>
+    <a class="room-btn" href="https://room.rakuten.co.jp/punpuninuhime/items" target="_blank" rel="noopener">楽天ROOMを見る<span>→</span></a>
   </div>
 
   <footer>
