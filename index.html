@@ -489,6 +489,17 @@ footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:upp
 .room-banner .room-btn:hover{background:#C94A72;color:#fff;transform:translateY(-2px)}
 .room-banner .room-btn:hover span{color:#fff;transform:translateX(3px)}
 @media(max-width:640px){.room-banner{padding:24px 20px}.room-banner .room-btn{width:100%;justify-content:center}}
+
+/* topview referral link 2026-12-19 */
+.tools li a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.tools li.ref{border-color:#141114}
+.tools li.ref a span{color:#E85D84;font-size:11px}
+.tools li.ref:hover{background:#141114;color:#fff}
+.tools .ref-note{grid-column:2;margin:0;font-size:12.5px;color:var(--text)}
+.tools .ref-note a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:1px solid #FF8FAB}
+.tools .ref-note a:hover{color:#C94A72}
+.tools .ref-note small{margin-left:10px;font-size:11px;opacity:.75}
+@media(max-width:760px){.tools .ref-note{grid-column:1}}
 </style>
 
 <nav>
@@ -553,9 +564,10 @@ footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:upp
     <div class="th"><span class="label">Program &amp; AI Tools</span><span class="tj">参加プログラム・使用AIツール</span></div>
     <ul>
       <li class="prog">CPP</li>
-      <li>CapCut</li><li>Pollo AI</li><li>AZ8</li><li>TopView</li><li>Vidu</li><li>DomoAI</li><li>VosuAI</li><li>FlovaAI</li><li>SJinn</li><li>Mage</li>
+      <li>CapCut</li><li>Pollo AI</li><li>AZ8</li><li class="ref"><a href="https://www.topview.ai/?via=punpun" target="_blank" rel="noopener sponsored">TopView<span>↗</span></a></li><li>Vidu</li><li>DomoAI</li><li>VosuAI</li><li>FlovaAI</li><li>SJinn</li><li>Mage</li>
       <li class="etc">and more ／ 他</li>
     </ul>
+    <p class="ref-note"><a href="https://www.topview.ai/?via=punpun" target="_blank" rel="noopener sponsored">Topviewはこちらから登録できます →</a><small>※紹介リンクを含みます</small></p>
   </div>
 </header>
 
