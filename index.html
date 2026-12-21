@@ -505,6 +505,15 @@ footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:upp
 @media(max-width:760px){.tools .ref-note{line-height:2}}
 /* mangami referral link 2026-12-19 */
 .tools .ref-note{line-height:2}
+
+/* luxury gold frame for kokuen monitor 2026-12-21 */
+.monitor{padding:20px;border-radius:22px;background:linear-gradient(135deg,#8a6a2f 0%,#d9b45b 18%,#f6e27a 32%,#b8912f 50%,#f3d67c 68%,#8a6a2f 86%,#e8c766 100%);box-shadow:0 36px 80px rgba(29,26,30,.32),0 10px 28px rgba(138,106,47,.35),inset 0 1px 0 rgba(255,255,255,.75),inset 0 -2px 6px rgba(90,64,10,.55)}
+.monitor video{border-radius:6px;box-shadow:0 0 0 2px #3a2c10,0 0 0 4px #e8c766,0 0 0 5px rgba(90,64,10,.8)}
+.monitor::before{content:"";position:absolute;inset:9px;border:1px solid rgba(255,248,214,.9);outline:1px solid rgba(90,64,10,.55);outline-offset:3px;border-radius:14px;pointer-events:none;z-index:1}
+.monitor::after{content:"◆";position:absolute;left:50%;top:2px;transform:translateX(-50%);font-size:11px;line-height:1;color:#5a400a;text-shadow:0 1px 0 rgba(255,248,214,.9);pointer-events:none;z-index:1}
+.monitor-stand{width:210px;height:16px;background:linear-gradient(180deg,#e8c766,#8a6a2f 55%,#4a3608);box-shadow:0 10px 22px rgba(90,64,10,.35),inset 0 1px 0 rgba(255,248,214,.9)}
+.monitor-cap{color:#8a6a2f}
+@media(max-width:640px){.monitor{padding:11px;border-radius:16px}.monitor::before{inset:5px;border-radius:11px;outline-offset:2px}.monitor::after{top:1px;font-size:8px}.monitor-stand{width:150px;height:12px}}
 </style>
 
 <nav>
