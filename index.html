@@ -506,14 +506,22 @@ footer{padding-block:56px;font-size:12px;letter-spacing:.18em;text-transform:upp
 /* mangami referral link 2026-12-19 */
 .tools .ref-note{line-height:2}
 
-/* luxury gold frame for kokuen monitor 2026-12-21 */
-.monitor{padding:20px;border-radius:22px;background:linear-gradient(135deg,#8a6a2f 0%,#d9b45b 18%,#f6e27a 32%,#b8912f 50%,#f3d67c 68%,#8a6a2f 86%,#e8c766 100%);box-shadow:0 36px 80px rgba(29,26,30,.32),0 10px 28px rgba(138,106,47,.35),inset 0 1px 0 rgba(255,255,255,.75),inset 0 -2px 6px rgba(90,64,10,.55)}
-.monitor video{border-radius:6px;box-shadow:0 0 0 2px #3a2c10,0 0 0 4px #e8c766,0 0 0 5px rgba(90,64,10,.8)}
-.monitor::before{content:"";position:absolute;inset:9px;border:1px solid rgba(255,248,214,.9);outline:1px solid rgba(90,64,10,.55);outline-offset:3px;border-radius:14px;pointer-events:none;z-index:1}
-.monitor::after{content:"◆";position:absolute;left:50%;top:2px;transform:translateX(-50%);font-size:11px;line-height:1;color:#5a400a;text-shadow:0 1px 0 rgba(255,248,214,.9);pointer-events:none;z-index:1}
-.monitor-stand{width:210px;height:16px;background:linear-gradient(180deg,#e8c766,#8a6a2f 55%,#4a3608);box-shadow:0 10px 22px rgba(90,64,10,.35),inset 0 1px 0 rgba(255,248,214,.9)}
-.monitor-cap{color:#8a6a2f}
-@media(max-width:640px){.monitor{padding:11px;border-radius:16px}.monitor::before{inset:5px;border-radius:11px;outline-offset:2px}.monitor::after{top:1px;font-size:8px}.monitor-stand{width:150px;height:12px}}
+/* punpun gorgeous frame for kokuen monitor 2026-12-21: pink x gold x white, paw/star/ribbon */
+.monitor-wrap{position:relative;padding-top:16px}
+.monitor-wrap::before,.monitor-wrap::after{position:absolute;top:2px;z-index:4;font-size:20px;line-height:1;color:#e8b64c;text-shadow:0 1px 0 #fff,0 3px 8px rgba(232,93,132,.45);pointer-events:none}
+.monitor-wrap::before{content:"✦ 🐾";left:6px;transform:rotate(-12deg)}
+.monitor-wrap::after{content:"🐾 ✦";right:6px;transform:rotate(12deg)}
+.monitor{padding:26px;border-radius:30px;background:radial-gradient(circle at 14px 14px,rgba(255,255,255,.95) 0 3px,transparent 4px) 0 0/34px 34px,radial-gradient(circle at 30px 30px,rgba(255,183,213,.9) 0 2.5px,transparent 3.5px) 0 0/34px 34px,linear-gradient(135deg,#ff8fab 0%,#ffd6e7 16%,#fff7fb 30%,#f6d365 46%,#ff9ebb 62%,#fff 76%,#e8b64c 90%,#ff8fab 100%);box-shadow:0 36px 80px rgba(201,74,114,.30),0 12px 30px rgba(232,182,76,.40),inset 0 2px 0 #fff,inset 0 -4px 10px rgba(201,74,114,.45),inset 0 0 0 2px rgba(255,255,255,.85)}
+.monitor video{border-radius:14px;box-shadow:0 0 0 3px #fff,0 0 0 6px #e8b64c,0 0 0 9px #ff8fab,0 0 0 11px #fff,0 10px 28px rgba(29,26,30,.35)}
+.monitor::before{content:"";position:absolute;inset:11px;border:2px solid rgba(255,255,255,.95);outline:2px solid rgba(232,182,76,.9);outline-offset:4px;border-radius:22px;box-shadow:inset 0 0 0 2px rgba(255,143,171,.65);pointer-events:none;z-index:1}
+.monitor::after{content:"🐾 ✦ 🎀 ✦ 🐾";position:absolute;left:50%;top:-15px;transform:translateX(-50%);z-index:5;white-space:nowrap;font-size:15px;line-height:1;padding:8px 18px;border-radius:99px;color:#fff;background:linear-gradient(90deg,#ff8fab,#e85d84 45%,#f6c453);border:2px solid #fff;box-shadow:0 6px 18px rgba(232,93,132,.45),0 0 0 2px #e8b64c;pointer-events:none}
+.monitor-live{z-index:3;left:40px;top:38px;background:linear-gradient(90deg,rgba(232,93,132,.92),rgba(246,196,83,.92));border:1.5px solid #fff;box-shadow:0 4px 14px rgba(232,93,132,.4)}
+.monitor-sound{background:linear-gradient(90deg,#fff,#ffe3ee);color:#c94a72;border:2px solid #ffb7d5;box-shadow:0 6px 18px rgba(232,93,132,.35)}
+.monitor-stand{width:230px;height:18px;background:linear-gradient(90deg,#ff8fab,#f6d365 50%,#ff8fab);border-radius:0 0 18px 18px;box-shadow:0 12px 24px rgba(232,93,132,.35),inset 0 2px 0 #fff}
+.monitor-cap{color:#c94a72;font-weight:700}
+.monitor-cap::before{content:"🐾 "}
+.monitor-cap::after{content:" 🐾"}
+@media(max-width:640px){.monitor-wrap{padding-top:13px}.monitor-wrap::before,.monitor-wrap::after{font-size:14px;top:4px}.monitor{padding:16px;border-radius:22px}.monitor::before{inset:7px;border-radius:17px;outline-offset:3px}.monitor::after{top:-12px;font-size:12px;padding:6px 13px}.monitor-live{left:24px;top:24px}.monitor-stand{width:160px;height:13px}}
 </style>
 
 <nav>
