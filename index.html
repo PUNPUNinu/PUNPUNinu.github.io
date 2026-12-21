@@ -982,7 +982,7 @@ const AWARDS = [{"year": "2026", "title": "OpenArt 日常ゲーム世界動画�
     if(v){
       v.muted=true; v.defaultMuted=true; v.setAttribute('muted','');
       const go=()=>{ if(!v.paused) return; const pl=v.play(); if(pl&&pl.catch) pl.catch(()=>{}); };
-      const url=v.dataset.src;
+      const url=v.dataset.src||'banner.mp4';
       /* iPhone needs the whole file in memory to loop smoothly, so load it as a local blob first */
       fetch(url).then(r=>{ if(!r.ok) throw 0; return r.blob(); })
         .then(b=>{ v.src=URL.createObjectURL(b.type?b:new Blob([b],{type:'video/mp4'})); v.load(); go(); })
