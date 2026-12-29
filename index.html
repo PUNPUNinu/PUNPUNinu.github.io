@@ -748,7 +748,7 @@ const ORDER = ["黒煙シリーズ","Pollo.AI","Domo.AI","Sousaku.AI","Mangami.A
   let curSel = 'PICK', query = '';
   function render(sel){
     curSel = sel;
-    let list = sel === 'PICK' ? WORKS.filter((w,i) => i < 8 || w.pick) : sel === 'ALL' ? WORKS : WORKS.filter(w => (w.cats||[]).includes(sel));
+    let list = sel === 'PICK' ? WORKS.filter(w => w.pick) : sel === 'ALL' ? WORKS : WORKS.filter(w => (w.cats||[]).includes(sel));
     if (query) list = list.filter(w => (w.title||'').toLowerCase().includes(query));
     const wc = document.getElementById('workCount'); if (wc) wc.textContent = list.length + '本';
     g.innerHTML = list.map(w => `
